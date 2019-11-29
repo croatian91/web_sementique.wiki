@@ -3,10 +3,11 @@
 # Web sémantique - T.P. 5
 
 **A la découverte de DBpedia et Sparql**
-Par Ivan Hanzek
+
+*Par Ivan Hanzek*
 
 ***Lien pour tester les requêtes:***
-[http://dbpedia.org/sparql/]([http://dbpedia.org/sparql/](http://dbpedia.org/sparql/))
+[http://dbpedia.org/sparql/](http://dbpedia.org/sparql/)
 
 ## Familiarisation avec l’ontologie Film et Person
 
